@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment | Cafe Bites</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="payment-page">
+
+    <h1>💳 Payment</h1>
+
+    <div class="payment-box">
+
+        <h2>Select Payment Method</h2>
+
+        <label>
+            <input type="radio" name="pay"> Cash on Delivery
+        </label>
+
+        <label>
+            <input type="radio" name="pay"> UPI
+        </label>
+
+        <label>
+            <input type="radio" name="pay"> Card Payment
+        </label>
+
+        <label>
+            <input type="radio" name="pay"> Net Banking
+        </label>
+
+        <hr>
+
+        <p class="total-pay">Total Amount: ₹<span id="pay-total">0</span></p>
+
+        <button onclick="placeOrder()">
+            Place Order sir! Please do order again!
+        </button>
+
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

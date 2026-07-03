@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart| Cafe Bites</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="cart-page">
+
+    <h1>Your Cart 🛒</h1>
+
+    <div class="checkout-steps">
+        <span>🛍️ Bag</span>
+        <span class="line"></span>
+        <span>📍 Address</span>
+        <span class="line"></span>
+        <span>💳 Payment</span>
+    </div>
+
+    <!-- YAHI PE REAL CART ITEMS AAYENGE -->
+    <div class="cart-box">
+
+        <h2>Order Summary</h2>
+        <p class="cart-subtitle">Review your delicious order before checkout ☕</p>
+
+        <div id="cart-items"></div>
+
+        <hr>
+
+        <div class="total">
+            <strong>Total</strong>
+            <strong id="total">₹0</strong>
+        </div>
+
+        <button class="checkout-btn" onclick="goToAddress()">
+    Proceed to Checkout
+</button>
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
